@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c180b6a5e2f9dbc49b6822e8ead39398, type: 3}
+  m_Name: PerfectShell
+  m_EditorClassIdentifier: 
+  Rarity: 4
+  Sprite: {fileID: 21300000, guid: 6bc1cfc67f3ade94eab626b99f91a135, type: 3}
+  OrbName: 
+  Description: 'Creates shield around you '
+  BeforeCastTime: 0.5
+  BlockMotionWhileCasting: 1
+  AfterCastTime: 2
+  BlockMotionWhileUse: 0
+  MPCost: 3
+  NumberOfUsages: 3
+  PerfectshellObject: {fileID: 2455180909468202168, guid: 386c159bdf158fb4a831643a680e8fb8, type: 3}
+  TimeToStay: 6

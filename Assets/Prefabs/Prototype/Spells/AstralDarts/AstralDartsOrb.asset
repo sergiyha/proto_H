@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59d6053791d01543a6b45b0fe4188b6, type: 3}
+  m_Name: AstralDartsOrb
+  m_EditorClassIdentifier: 
+  Rarity: 4
+  Sprite: {fileID: 21300000, guid: d6047d93c81dfde4fa6e4a8938e05db3, type: 3}
+  OrbName: Astral Darts
+  Description: Release 3 homing darts / mid range
+  BeforeCastTime: 0.3
+  BlockMotionWhileCasting: 1
+  AfterCastTime: 1.5
+  BlockMotionWhileUse: 0
+  MPCost: 3
+  NumberOfUsages: 5
+  _prefab: {fileID: 823570844880505815, guid: aadfafe0a1992734794fb66582414a57, type: 3}
+  SpawnHeight: 1.5
+  SpawnDistance: 1
+  ProjectileSpawnAngles:
+  - -90
+  - 90
+  - 0
+  OneDeflect: 1
+  TargetOffset: 1

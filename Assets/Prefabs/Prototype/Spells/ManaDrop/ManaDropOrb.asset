@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d71311d876bbffe4d91af659584dc65a, type: 3}
+  m_Name: ManaDropOrb
+  m_EditorClassIdentifier: 
+  Rarity: 5
+  Sprite: {fileID: 21300000, guid: 5c8ed9559d30dd74fbde7b8e67f806e4, type: 3}
+  OrbName: Mana Drop
+  Description: Mana +1
+  BeforeCastTime: 0.05
+  BlockMotionWhileCasting: 0
+  AfterCastTime: 0.1
+  BlockMotionWhileUse: 0
+  MPCost: 0
+  NumberOfUsages: 1
+  ManaToIncrease: 1
