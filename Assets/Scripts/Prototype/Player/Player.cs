@@ -31,7 +31,7 @@ namespace Prototype
 		private float _maxAccumTime = 5;
 		private float _maxAccumDamage = 5;
 
-		
+
 
 
 		[ServerRpc(RequireOwnership = false)]
@@ -105,7 +105,8 @@ namespace Prototype
 			{
 				Debug.LogError("invincible");
 
-				_invisibilityTween = Tween.Custom(0f, 1f, 0.3f, (value) => { _visual.SetActive(value > 0.5f); }, Ease.Linear, -1, CycleMode.Yoyo);
+				_invisibilityTween = Tween.Custom(0f, 1f, 0.3f, (value) => { _visual.SetActive(value > 0.5f); },
+					Ease.Linear, -1, CycleMode.Yoyo);
 			}
 			else
 			{
@@ -140,30 +141,18 @@ namespace Prototype
 			{
 				OtherPlayersManager.Instance.AddOtherPlayer(this);
 			}
-			
+
 		}
-		
+
 		public override void OnStopClient()
 		{
 			_invincible.OnChange -= OnInvincibleValueChange;
 			_invisibilityTween.Stop();
 			_delayInvincibilityReset.Stop();
-			if (!IsOwner)
-			{
-				OtherPlayersManager.Instance.RemoveOtherPlayer(this);
-			}
-		}
-		
-		
-		public override void OnStopNetwork()
-		{
-			if (IsOwner)
-			{
-				OtherPlayersManager.Instance.RemoveOtherPlayer(this);
-			}
+
+			OtherPlayersManager.Instance.RemoveOtherPlayer(this);
+
 		}
 
-
-		
 	}
 }
